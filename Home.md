@@ -1,6 +1,6 @@
-<center>About Project </center>
+# Project Description
 
-Requirements
+## Requirements
 
 Laravel Project to grab weather data for a given list of longitudes and latitudes scheduled every 2 minutes.
 
@@ -14,7 +14,7 @@ Laravel Project to grab weather data for a given list of longitudes and latitude
 - 52.515816
 - 13.454293
 
-For this purpose you should use the following API: https://openweathermap.org/current
+## For this purpose you should use the following API: https://openweathermap.org/current
 
 Your license key is: 
 	
